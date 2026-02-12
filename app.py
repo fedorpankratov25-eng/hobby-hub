@@ -2,7 +2,7 @@ import streamlit as st
 
 st.set_page_config(page_title="Hobby Hub Chatbot", page_icon="💬")
 
-st.title("💬 Hobby Hub Chatbot")
+st.title("💬  chaty boty bestie")
 
 # Initialize chat history
 if "messages" not in st.session_state:
